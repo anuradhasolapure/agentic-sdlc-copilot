@@ -1,5 +1,7 @@
 # Governance checkpoints and human-authorized rework
 
+An interim Git checkpoint carries approved files, not governance state. It may be committed or pushed separately with explicit human authorization under the [Git checkpoint policy](../.github/skills/git-workflow/SKILL.md). Its hashes are over exact bytes, so verify them after checkout on every platform. It is not a signed export, cannot restore approvals, and does not permit opening a story PR before Stage 7 approval.
+
 Scope: framework maintenance (Workflow Persistence V2, Phase 2). Not a Jira story artifact.
 
 ## Purpose and assumptions
